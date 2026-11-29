@@ -1,81 +1,138 @@
 # EcoCare — Waste Management & Recycling Platform
 
-EcoCare is a responsive waste management and recycling demonstration platform built with React. It helps users explore waste collection services, learn how to recycle different materials, submit demonstration collection requests, and track saved requests.
+EcoCare is a responsive waste management and recycling platform designed to help users explore waste collection services, submit collection requests, track their requests, and learn about responsible recycling.
 
 ## Features
 
-- **Home:** Introduction to EcoCare and featured services.
-- **Services:** Explore available waste management services.
-- **Recycling Guide:** Learn how to sort and recycle six categories of waste.
-- **Request Collection:** Submit a collection request using a validated form.
-- **Track Collection:** Search for a request using its reference number.
-- **My Requests:** View saved requests and filter them by status.
-- **Dark Mode:** Switch between light and dark themes.
-- **Responsive Navigation:** Navigate using the desktop menu or mobile hamburger menu.
+- **Home Page:** Introduction to EcoCare and its waste management services.
+- **Services:** Explore available waste collection services.
+- **Request Collection:** Submit a waste collection request through an interactive form.
+- **My Requests:** View previously submitted collection requests.
+- **Track Collection:** Look up collection request information and monitor its status.
+- **Recycling Guide:** Learn how to sort and recycle different types of waste.
+- **Request Management:** Store and manage request information using browser local storage.
+- **Responsive Design:** Layout designed to work across desktop, tablet, and mobile screens.
 
-## Technologies
+## Technologies Used
 
 - React
-- Vite
-- React Router
-- Tailwind CSS
 - JavaScript
-- HTML and CSS
-- Browser localStorage
+- Vite
+- Tailwind CSS v4
+- React Router
+- ESLint
+- Browser Local Storage
+
+## Project Structure
+
+```text
+waste-management/
+├── public/
+│   ├── favicon.svg
+│   └── icons.svg
+├── src/
+│   ├── assets/
+│   ├── components/
+│   │   ├── Footer.jsx
+│   │   ├── NavIcon.jsx
+│   │   ├── Navbar.jsx
+│   │   ├── RequestCard.jsx
+│   │   ├── ServiceCard.jsx
+│   │   └── StatusBadge.jsx
+│   ├── data/
+│   │   ├── recycling.js
+│   │   └── services.js
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── MyRequests.jsx
+│   │   ├── RecyclingGuide.jsx
+│   │   ├── RequestCollection.jsx
+│   │   ├── Services.jsx
+│   │   └── TrackCollection.jsx
+│   ├── utils/
+│   │   └── requestStorage.js
+│   ├── App.css
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── .gitignore
+├── eslint.config.js
+├── index.html
+├── package-lock.json
+├── package.json
+└── vite.config.js
+```
 
 ## Getting Started
 
-### 1. Install dependencies
+Follow these steps to run EcoCare locally.
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/REDSTAR268/ecocare-waste-management.git
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd ecocare-waste-management
+```
+
+### 3. Install dependencies
 
 ```bash
 npm install
 ```
 
-### 2. Start the development server
+### 4. Start the development server
 
 ```bash
 npm run dev
 ```
 
-### 3. Run code checks
+Open the local URL displayed in your terminal, usually:
 
-```bash
-npm run lint
+```text
+http://localhost:5173/
 ```
 
-### 4. Create a production build
+## Available Scripts
 
-```bash
-npm run build
-```
-
-### 5. Preview the production build
-
-```bash
-npm run preview
-```
+| Command | Description |
+|---|---|
+| `npm run dev` | Start the development server |
+| `npm run lint` | Check code using ESLint |
+| `npm run build` | Create a production build |
+| `npm run preview` | Preview the production build locally |
 
 ## Data Storage
 
-This is a frontend demonstration project. Collection requests are stored in the browser using localStorage.
+EcoCare uses the browser's Local Storage to save collection request information.
 
-There is no real collection service, backend database, or automatic collection scheduling. Request statuses are demonstration data.
+This is a frontend demonstration project. It does not currently use a backend database or connect to a real waste collection service. Request information is stored locally in the browser where the application is used.
 
-## Project Structure
+## Project Validation
 
-```text
-src/
-├── assets/
-├── components/
-├── data/
-├── pages/
-├── utils/
-├── App.jsx
-├── App.css
-├── index.css
-└── main.jsx
-```
+The project has successfully passed:
 
-## Important Note
+- ESLint code checks.
+- Vite production build.
 
-EcoCare is an educational demonstration project and does not provide actual waste collection services.
+## Future Improvements
+
+- Backend database integration.
+- User authentication and account management.
+- Real-time collection updates.
+- Integration with actual waste collection services.
+- Administrative dashboard.
+
+## Author
+
+**REDSTAR268**
+
+GitHub: https://github.com/REDSTAR268
+
+## License
+
+No license has currently been specified for this repository.
