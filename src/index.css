@@ -4,6 +4,7 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 /* Global foundation */
+
 *,
 *::before,
 *::after {
@@ -23,6 +24,7 @@ body {
   min-height: 100vh;
   margin: 0;
   overflow-x: clip;
+
   font-family: Inter, "Segoe UI", Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -33,6 +35,8 @@ body {
   min-height: 100vh;
   overflow-x: clip;
 }
+
+/* Media elements */
 
 img,
 picture,
@@ -46,6 +50,8 @@ img {
   display: block;
   height: auto;
 }
+
+/* Form elements */
 
 button,
 input,
@@ -62,10 +68,14 @@ button:disabled {
   cursor: not-allowed;
 }
 
+/* Links */
+
 a {
   -webkit-tap-highlight-color: transparent;
   text-decoration: none;
 }
+
+/* Text */
 
 h1,
 h2,
@@ -75,21 +85,28 @@ p {
   overflow-wrap: break-word;
 }
 
+/* Selected text */
+
 ::selection {
   background: #bbf7d0;
   color: #14532d;
 }
+
+/* Keyboard focus */
 
 :focus-visible {
   outline: 3px solid #16a34a;
   outline-offset: 3px;
 }
 
+/* Prevent flex children from overflowing */
+
 .min-w-0 {
   min-width: 0;
 }
 
 /* Scrollbar */
+
 * {
   scrollbar-width: thin;
   scrollbar-color: #86a98d transparent;
@@ -109,100 +126,8 @@ p {
   background: transparent;
 }
 
-/* Navigation icon animations */
-.home-door {
-  transform-box: fill-box;
-  transform-origin: left center;
-}
-
-.group:hover .home-door {
-  animation: home-door-open 1s ease-in-out 1;
-}
-
-@keyframes home-door-open {
-  0% { transform: perspective(80px) rotateY(0deg); }
-  45% { transform: perspective(80px) rotateY(-65deg); }
-  100% { transform: perspective(80px) rotateY(0deg); }
-}
-
-.service-wheel {
-  transform-box: fill-box;
-  transform-origin: center;
-}
-
-.group:hover .service-wheel {
-  animation: wheel-spin 1s ease-in-out 1;
-}
-
-@keyframes wheel-spin {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
-}
-
-.recycle-arrows {
-  transform-box: fill-box;
-  transform-origin: center;
-}
-
-.group:hover .recycle-arrows {
-  animation: recycle-spin 1.2s ease-in-out 1;
-}
-
-@keyframes recycle-spin {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
-}
-
-.request-paper {
-  transform: translateX(0);
-}
-
-.group:hover .request-paper {
-  animation: paper-slide 1s ease-in-out 1;
-}
-
-@keyframes paper-slide {
-  0%, 100% { transform: translateX(0); }
-  45% { transform: translateX(-5px); }
-}
-
-.track-pulse {
-  transform-box: fill-box;
-  transform-origin: center;
-  opacity: 0;
-}
-
-.group:hover .track-pulse {
-  animation: pin-pulse 1s ease-in-out 1;
-}
-
-@keyframes pin-pulse {
-  0%, 100% {
-    opacity: 0;
-    transform: scale(1);
-  }
-
-  45% {
-    opacity: 0.6;
-    transform: scale(1.4);
-  }
-}
-
-.request-fold {
-  transform-box: fill-box;
-  transform-origin: right bottom;
-}
-
-.group:hover .request-fold {
-  animation: document-fold 1s ease-in-out 1;
-}
-
-@keyframes document-fold {
-  0%, 100% { transform: rotate(0deg); }
-  45% { transform: rotate(-18deg); }
-}
-
 /* Reduced motion accessibility */
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
